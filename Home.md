@@ -10,17 +10,17 @@ Develop algorithms to more accurately identify whether images of forests and fol
 ## Source of Data and Lable
 Training pictures and the labels providers: Christian Requena Mesa, Thore Engel, Amrita Menon, Emma Bradley. The data set contains pictures taken in a Brazilian national forest. In some of the pictures there is Hydrangea, a beautiful invasive species original of Asia.
 ### File descriptions
-train.7z - the training set (contains 2295 images).
-train_labels.csv - the correct labels for the training set.
-test.7z - the testing set (contains 1531 images), ready to be labeled.
-sample_submission.csv - a sample submission file in the correct format.
+* train.7z - the training set (contains 2295 images).
+* train_labels.csv - the correct labels for the training set.
+* test.7z - the testing set (contains 1531 images), ready to be labeled.
+* sample_submission.csv - a sample submission file in the correct format.
 ### Data fields
 name - the name of the sample picture file (numbers)
 invasive - the probability of the picture containing an invasive species. A probability of 1 means the species is present.
 ## Proposed approach
 Build and train CNN model architecture in TensorFlow backend.
 ## Progress Update
-#Import Labels and check image distribution.
-#Separate Images according to their labels. Move them to either class folder true/ or false/(containing or not invasive species in the image).
-#Divide the entire training dataset into training(1895 images) and validation datasets(400 images) manually.
-#Use the Keras VGG16 application with weights without top, and add an untrained DNN on top.
+1. Import Labels and check image distribution.
+2. Separate Images according to their labels. Move them to either class folder true/ or false/(containing or not invasive species in the image).
+3. Divide the entire training dataset into training(1895 images) and validation datasets(400 images) manually.
+4. Use the Keras VGG16 application with weights without top, and add an untrained DNN on top.
