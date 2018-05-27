@@ -20,7 +20,7 @@ invasive - the probability of the picture containing an invasive species. A prob
 ## Proposed approach
 Build and train CNN model architecture in TensorFlow backend.
 ## Progress Update
-Import Labels and check image distribution.
-Separate Images according to their labels. Move them to either class folder true/ or false/(containing or not invasive species in the image).
-Divide the entire training dataset into training(1895 images) and validation datasets(400 images) manually.
-Use the Keras VGG16 application with weights without top, and add an untrained DNN on top.
+#Import Labels and check image distribution.
+#Separate Images according to their labels. Move them to either class folder true/ or false/(containing or not invasive species in the image).
+#Divide the entire training dataset into training(1895 images) and validation datasets(400 images) manually.
+#Use the Keras VGG16 application with weights without top, and add an untrained DNN on top.
