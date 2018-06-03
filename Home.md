@@ -23,4 +23,5 @@ Build and train CNN model architecture in TensorFlow backend.
 1. Import Labels.
 2. Separate Images according to their labels. Move them to either class folder yes/ or no/(containing or not invasive species in the image).
 3. Divide the entire training dataset into training(yes/1063 images, no/652 images) and validation datasets(yes/287 images, no/197 images), training:validation = 75:25.
-4. Use the Keras VGG16 application with weights without top, and add an untrained DNN on top.
+4. Use the Keras ResNet50 model with weights without top, and add an untrained DNN on top.
+5. Achieve validation accuracy 0.9855, testing accuracy 0.98832. 
